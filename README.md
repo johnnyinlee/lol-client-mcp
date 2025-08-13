@@ -2,6 +2,10 @@
 
 An MCP (Model-Controller-Processor) server for accessing League of Legends client data. This server provides a collection of tools that communicate with the League of Legends Live Client Data API to retrieve in-game data.
 
+<a href="https://glama.ai/mcp/servers/@johnnyinlee/lol-client-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@johnnyinlee/lol-client-mcp/badge" alt="lol-client-mcp Public MCP server" />
+</a>
+
 ## Overview
 
 This project accesses real-time game data using the League of Legends game client's Live Client Data API. It utilizes the FastMCP framework to expose various endpoints as tools.
